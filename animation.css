@@ -1,0 +1,91 @@
+ body {
+        background: rgb(183, 28, 226);
+        justify-content: center;
+      }
+
+      .form{
+        background-color: rgb(206, 78, 241);
+        color: aliceblue;
+        margin:50px;
+        margin-left: 400px;
+        margin-right:400PX ;
+        margin-top: 100px;
+        text-align: center;
+        border-radius: 10px;
+        height: 300px;
+        width: 200px;
+        padding-top: 10px;
+        align-items: center;
+    
+    }
+
+    .form:hover{
+        animation-name: pulse;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+      }
+
+  
+      @keyframes pulse {
+        0% { box-shadow:0 0 0 0 rgb(218, 122, 154); }
+        100% {
+      }
+    }
+
+    
+    
+    .pic img {
+        height: 100px;
+        width: 100px;
+        border-radius: 100px;
+        border: 3px solid khaki;
+        animation-name : bounce;
+        animation-duration:3s; 
+        animation-iteration-count: infinite;
+        animation-duration: alternate;
+
+    }
+    @keyframes bounce {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {transform: translateY(-10px);
+        }
+             
+
+    }
+
+    .foot {
+        align-items: center;
+        border-radius: 20px;
+        color: antiquewhite;
+        background-color:rgb(231, 77, 128);
+        width: 100px;
+        height: 40px;
+        margin-left: 100px;
+        display: flex;
+        justify-content: center;
+        font-weight: bold;
+        transition-property: background;
+      transition-duration: 0.5s;
+      transition-timing-function: ease;
+      transition-property: transform;
+      transition-duration: 0.3s;
+      transition-timing-function: ease;
+      /* Animation separated */
+      animation-name: pulse;
+      animation-duration: 2s;
+      animation-iteration-count: infinite;
+    }
+
+    .foot:hover {
+      background: yellow;
+      transform: scale(1.1);
+      color: rgb(110, 29, 157);
+    }
+
+    @keyframes pulse {
+      0% { box-shadow:0 0 0 0 rgb(218, 122, 154); }
+      100% { box-shadow:0 0 0 10px rgb(226, 150, 175) ; }
+    }
+    
